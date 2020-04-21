@@ -20,4 +20,5 @@ If you ever decide to change boost version or location, just edit all .vcxproj f
 
 ------------
 
-Now you should be able to build VS solution.
+### Build solution
+Open `vs2010/Stellaris_WinXP_fix.sln` and build `Release` configuration.
