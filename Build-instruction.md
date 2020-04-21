@@ -8,7 +8,7 @@ Install to Program Files.
 
 ------------
 
-Binary release, because it has `lib32-msvc-10.0` dir with pre-built libraries.
+Binary release, because it has `lib32-msvc-10.0\` dir with pre-built libraries.
 
 If you ever decide to change boost version or location, just edit all .vcxproj files.
 
